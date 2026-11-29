@@ -1,6 +1,6 @@
 ![Qiita WordCloud](docs/images/latest.png)
 
-*最終更新: 2026-11-28*
+*最終更新: 2026-11-29*
 
 # Qiita Title Analyzer
 
